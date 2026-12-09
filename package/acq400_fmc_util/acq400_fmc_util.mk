@@ -5,7 +5,7 @@
 ################################################################################
 
 ACQ400_FMC_UTIL_VERSION = 1.1
-ACQ400_FMC_UTIL_SITE = $(call github,petermilne,fmctools,V$(ACQ400_FMC_UTIL_VERSION))
+ACQ400_FMC_UTIL_SITE = $(call github,d-tacq,fmctools,V$(ACQ400_FMC_UTIL_VERSION))
 ACQ400_FMC_UTIL_INSTALL_STAGING = YES
 
 define ACQ400_FMC_UTIL_BUILD_CMDS

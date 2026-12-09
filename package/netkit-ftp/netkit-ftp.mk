@@ -5,7 +5,7 @@
 ################################################################################
 
 NETKIT_FTP_VERSION = 0.17
-NETKIT_FTP_SITE = $(call github,petermilne,netkit-ftp,V$(NETKIT_FTP_VERSION))
+NETKIT_FTP_SITE = $(call github,d-tacq,netkit-ftp,V$(NETKIT_FTP_VERSION))
 NETKIT_FTP_INSTALL_STAGING = YES
 
 define NETKIT_FTP_BUILD_CMDS
