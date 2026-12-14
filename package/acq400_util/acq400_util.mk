@@ -4,8 +4,9 @@
 #
 ################################################################################
 
-ACQ400_UTIL_VERSION = 1.4
-ACQ400_UTIL_SITE = $(call github,d-tacq,acq400_utils,V$(ACQ400_UTIL_VERSION))
+# ACQ400_UTIL_VERSION = 887007797271011e86017f49fbfb311fd89a00b3
+ACQ400_UTIL_VERSION = 4c870f912f0e669ca480853bab6feeb75939fe75
+ACQ400_UTIL_SITE = $(call github,d-tacq,acq400_utils,$(ACQ400_UTIL_VERSION))
 ACQ400_UTIL_INSTALL_STAGING = YES
 
 ifeq ($(BR2_PACKAGE_POPT),y)
